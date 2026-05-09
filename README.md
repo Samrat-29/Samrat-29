@@ -22,6 +22,6 @@
 ![](https://github-contributor-stats.vercel.app/api?username=Samrat-29&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
-[![](https://komarev.com/ghpvc/?username=Samrat-29&icon=0&color=4)](https://visitcount.itsvg.in)
+![](https://komarev.com/ghpvc/?username=Samrat-29&label=Profile%20Views&color=0e75b6&style=flat)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
